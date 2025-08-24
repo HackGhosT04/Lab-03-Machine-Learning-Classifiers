@@ -160,3 +160,4 @@ for name, clf in models.items():
     else:
         y_pred = clf.predict(X_test)
     print(f"{name}: {accuracy_score(y_test, y_pred):.2f}")
+
